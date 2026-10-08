@@ -5,5 +5,5 @@
 
     1. Forense Digital 
     2. Esteganográfia
-    3. Pentest
+    3. Governança
 
